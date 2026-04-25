@@ -1,0 +1,17 @@
+Per-Variant Best Model Report
+=============================
+
+1. original (output/rgb.png) -> best model: HSV | score=0.5900
+   why: strong composition preservation, keeps tone changes controlled, keeps contrast balanced.
+2. light_fade (output/gray.png) -> best model: XYZ | score=0.7848
+   why: strong composition preservation, reduces chroma for a softer look, keeps contrast balanced.
+3. fade (output/hsv.png) -> best model: HSV | score=0.3384
+   why: acceptable structure match, improves image brightness, applies stronger contrast shift.
+4. bright (output/hls.png) -> best model: XYZ | score=0.4329
+   why: good structure retention, keeps tone changes controlled, applies stronger contrast shift.
+5. contrast (output/ycrcb.png) -> best model: HLS | score=0.4451
+   why: good structure retention, improves image brightness, applies stronger contrast shift.
+6. blur (output/lab.png) -> best model: HLS | score=0.3968
+   why: good structure retention, improves image brightness, applies stronger contrast shift.
+
+Global best pair: output/gray.png with HLS (score=0.6458)
